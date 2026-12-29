@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doggy Dreamland</title>
+  <!-- TAB ICON (favicon): paw print on the browser tab -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+
+  <!-- FONT: Fredoka from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- OUR STYLES -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER: the bar across the top, with the site title (logo) and nav links -->
+  <header class="site-header">
+    <h1 class="logo">Doggy Dreamland</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#gallery">Photos</a>
+      <a href="#hours">Hours</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO: full-screen welcome banner, photo / text / photo -->
+  <section class="hero">
+    <img src="images/Zeus.jpeg" alt="Zeus" class="hero-img tilt-left">
+    <div class="hero-text">
+      <h2>Welcome to my site</h2>
+      <p class="tagline">Where every pup plays, naps, and dreams.</p>
+      <p>Safe, fun, and supervised doggy daycare your dog will love and you can trust.</p>
+      <a href="#contact" class="cta-btn">Book a Tour</a>
+    </div>
+    <img src="images/Zeus1.jpeg" alt="Zeus" class="hero-img tilt-right">
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Doggy Dreamland</h2>
+    <p>At Doggy Dreamland, every dog is treated like family. We're a safe, clean, and fun place where your pup can play, make friends, and nap the day away while you're at work or running errands.</p>
+    <p>Our caring staff keeps a close eye on every dog all day long. Pups are grouped by size and energy level, so the big goofballs and the little cuddlers each get a play group that feels just right.</p>
+    <ul class="about-list">
+      <li>🐾 Indoor and outdoor play yards</li>
+      <li>🐾 Supervised group play all day</li>
+      <li>🐾 Cozy nap areas for quiet time</li>
+      <li>🐾 Fresh water and scheduled potty breaks</li>
+      <li>🐾 Daily photo updates for pet parents</li>
+    </ul>
+    <p>Come visit us for a tour and let your pup sniff around. We can't wait to meet them!</p>
+  </section>
+
+  <!-- SERVICES & PRICING: price cards plus a list of extra services -->
+<section id="services" class="section">
+  <h2>Services &amp; Pricing</h2>
+  <p class="section-intro">Simple, honest pricing. Every new pup starts with a quick temperament check to find their perfect play group.</p>
+
+  <div class="pricing-grid">
+    <div class="price-card">
+      <h3>Half Day</h3>
+      <p class="price">$28</p>
+      <p class="price-note">Up to 5 hours</p>
+      <ul>
+        <li>Supervised group play</li>
+        <li>Water and potty breaks</li>
+        <li>Perfect for errand days</li>
+      </ul>
+    </div>
+
+    <div class="price-card featured">
+      <span class="badge">Most Popular</span>
+      <h3>Full Day</h3>
+      <p class="price">$40</p>
+      <p class="price-note">5+ hours of fun</p>
+      <ul>
+        <li>All-day supervised play</li>
+        <li>Midday nap time</li>
+        <li>Daily photo update</li>
+      </ul>
+    </div>
+
+    <div class="price-card">
+      <h3>10-Day Pack</h3>
+      <p class="price">$350</p>
+      <p class="price-note">Just $35 per day</p>
+      <ul>
+        <li>10 full days of daycare</li>
+        <li>Use within 90 days</li>
+        <li>Best value for regulars</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="extras">
+    <h3>Other Services</h3>
+    <ul class="extras-list">
+      <li><span>Overnight Boarding</span><span>$60 / night</span></li>
+      <li><span>Unlimited Monthly Daycare</span><span>$599 / month</span></li>
+      <li><span>Bath &amp; Brush</span><span>$25</span></li>
+      <li><span>Temperament Evaluation (first visit)</span><span>$25</span></li>
+    </ul>
+  </div>
+
+  <a href="#contact" class="cta-btn">Book a Tour</a>
+</section>
+
+<!-- REVIEWS: rating summary plus three review cards -->
+<section id="reviews" class="section">
+  <h2>What Pet Parents Say</h2>
+  <p class="rating-summary">
+    <span class="stars">★★★★★</span>
+    4.9 out of 5 from 120+ happy families
+  </p>
+
+  <div class="reviews-grid">
+    <figure class="review-card">
+      <div class="avatar">M</div>
+      <div class="stars">★★★★★</div>
+      <blockquote>"Luna literally drags me to the door every morning. The staff sends the cutest photos during the day, and she comes home happy and worn out. Best decision we've made for her."</blockquote>
+      <figcaption>
+        <strong>Maria G.</strong>
+        <span>Mom to Luna, Golden Retriever</span>
+      </figcaption>
+    </figure>
+
+    <figure class="review-card">
+      <div class="avatar">D</div>
+      <div class="stars">★★★★★</div>
+      <blockquote>"Our rescue used to be nervous around other dogs. After a few weeks in the small play group, he's a totally different pup. You can tell the team really knows dogs."</blockquote>
+      <figcaption>
+        <strong>Derrick T.</strong>
+        <span>Dad to Bruno, Pit Bull Mix</span>
+      </figcaption>
+    </figure>
+
+    <figure class="review-card">
+      <div class="avatar">A</div>
+      <div class="stars">★★★★☆</div>
+      <blockquote>"Clean, friendly, and super easy drop-off on my way to work. The 10-day pack saves us a lot. Only wish they opened a little earlier on weekends!"</blockquote>
+      <figcaption>
+        <strong>Ashley R.</strong>
+        <span>Mom to Biscuit, Corgi</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+  <!-- PHOTOS: 9-photo gallery with hover captions, click a photo to see it big -->
+<section id="gallery" class="section">
+  <h2>Photos</h2>
+  <p class="section-intro">A peek at a day in the life at Doggy Dreamland. Click any photo to see it bigger.</p>
+
+  <div class="gallery">
+    <figure class="gallery-item">
+      <img src="images/Zeus.jpeg" alt="Zeus relaxing">
+      <figcaption>Zeus, our top napper</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.dog.ceo/breeds/retriever-golden/n02099601_2295.jpg" alt="Golden retriever">
+      <figcaption>Morning zoomies</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.dog.ceo/breeds/corgi-cardigan/n02113186_4536.jpg" alt="Corgi">
+      <figcaption>Small pup play group</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.dog.ceo/breeds/labrador/n02099712_6619.jpg" alt="Labrador">
+      <figcaption>Fetch champion of the week</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="images/Zeus1.jpeg" alt="Zeus outside">
+      <figcaption>Zeus in the outdoor yard</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.dog.ceo/breeds/husky/n02110185_58.jpg" alt="Husky">
+      <figcaption>Cool-down time</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.dog.ceo/breeds/beagle/n02088364_12710.jpg" alt="Beagle">
+      <figcaption>Sniff and explore</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.dog.ceo/breeds/bulldog-french/n02108915_4303.jpg" alt="French bulldog">
+      <figcaption>Best buds</figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <img src="https://images.dog.ceo/breeds/pug/n02110958_15981.jpg" alt="Pug">
+      <figcaption>Ready for pick-up</figcaption>
+    </figure>
+  </div>
+</section>
+
+  <!-- HOURS & LOCATION: hours table on the left, address and map on the right -->
+<section id="hours" class="section">
+  <h2>Hours &amp; Location</h2>
+
+  <div class="hours-location">
+    <div class="info-box">
+      <h3>Hours</h3>
+      <table class="hours-table">
+        <tr data-day="1"><td>Monday</td><td>6:30 AM – 7:00 PM</td></tr>
+        <tr data-day="2"><td>Tuesday</td><td>6:30 AM – 7:00 PM</td></tr>
+        <tr data-day="3"><td>Wednesday</td><td>6:30 AM – 7:00 PM</td></tr>
+        <tr data-day="4"><td>Thursday</td><td>6:30 AM – 7:00 PM</td></tr>
+        <tr data-day="5"><td>Friday</td><td>6:30 AM – 7:00 PM</td></tr>
+        <tr data-day="6"><td>Saturday</td><td>8:00 AM – 5:00 PM</td></tr>
+        <tr data-day="0"><td>Sunday</td><td>9:00 AM – 3:00 PM</td></tr>
+      </table>
+      <p class="hours-note">Boarding drop-off and pick-up are available during open hours.</p>
+    </div>
+
+    <div class="info-box">
+      <h3>Find Us</h3>
+      <p>123 Dreamland Ave<br>Milwaukee, WI 53212</p>
+      <p>
+        <a href="tel:+14145550123">(414) 555-0123</a><br>
+        <a href="mailto:hello@doggydreamland.com">hello@doggydreamland.com</a>
+      </p>
+      <iframe
+        class="map"
+        src="https://www.google.com/maps?q=Milwaukee,+WI&output=embed"
+        loading="lazy"
+        title="Map to Doggy Dreamland">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+  <!-- NEWS + CONTACT: one screen, news on top (80%), contact strip on the bottom (20%) -->
+  <section id="news" class="section news-contact">
+
+    <div class="news-area">
+      <h2>News</h2>
+      <article class="card">
+        <h3>My site is live</h3>
+        <p class="date">December 15, 2026</p>
+        <p>I built my first website today.</p>
+      </article>
+      <article class="card">
+        <h3>Another update</h3>
+        <p class="date">Coming soon</p>
+        <p>Copy one of these article blocks to add a new post.</p>
+      </article>
+    </div>
+
+    <div id="contact" class="contact-area">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="text" id="message" placeholder="Your message" required>
+        <button type="submit">Send</button>
+      </form>
+      <p id="form-message"></p>
+      <p class="copyright">&copy; 2026 Doggy Dreamland. All rights reserved.</p>
+    </div>
+
+  </section>
+
+  <!-- LIGHTBOX: hidden overlay that shows a photo big when you click it -->
+  <div id="lightbox" class="lightbox">
+    <img id="lightbox-img" alt="Enlarged photo">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
